@@ -17,7 +17,7 @@ new Promise((resolve,reject)=>{
 })
 
 //understand the concept of fetch in console
-/*async function test(){
+async function test(){
     console.log("this is asynchronous function and we want to fetch data from the server")
     const response=await fetch("")
 } 
