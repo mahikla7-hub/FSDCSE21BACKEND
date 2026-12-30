@@ -1,6 +1,6 @@
-//Synchronous and asynchronous programming
+
 //Synchronous programming: code is executed line by line, on 
-/*console.log("java script");
+console.log("java script");
 function hello(){
     console.log("hello, World!");
 }
